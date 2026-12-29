@@ -20,6 +20,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.util.Prediction;
 import net.minecraft.util.ProblemReporter;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
@@ -118,9 +119,8 @@ public class ClickHostiles implements ModInitializer {
 		serverLevel.playSound(null, entity.blockPosition(), SoundEvents.ITEM_PICKUP, SoundSource.PLAYERS, 1.0F, 1.0F);
 
 		entity.discard();
-		if (!player.getInventory().add(stack)) {
-			player.drop(stack, false);
-		}
+		player.getInventory().placeItemBackInInventory(stack, Prediction.SERVER_ONLY);
+		
 		return InteractionResult.SUCCESS;
 	}
 
