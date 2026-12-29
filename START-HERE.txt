@@ -1,0 +1,14 @@
+CLICKHOSTILES for Minecraft 26.4 - build it on GitHub (no Java needed)
+
+1. Open your repo (Click-Hostile) on github.com.
+2. Click "Add file" > "Upload files". Drag EVERYTHING inside this folder
+   (including the .github folder) into the page.
+3. At the bottom pick "Create a new branch" and name it 26.4.
+   Click "Commit changes".
+4. Click the "Actions" tab. Wait about 5 minutes for a green check.
+5. Click the finished run, scroll to "Artifacts", download "clickhostiles-26.4-jar".
+6. Unzip it. Use clickhostiles-1.1.0-26.4.jar (NOT -sources).
+   Put it in your Minecraft 26.4 mods folder with Fabric API for 26.4
+   (and Fabric Loader 0.20.1 or newer).
+
+Red X? Click the run, copy the error text, and send it to Claude.

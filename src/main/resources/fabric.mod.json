@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "clickhostiles",
+  "version": "${version}",
+  "name": "ClickHostiles",
+  "description": "Sneak + right-click hostile mobs with an empty hand to pick them up as a head. Right-click a block with the head to place the same mob back.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.clickhostiles.ClickHostiles"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
